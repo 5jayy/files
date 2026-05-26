@@ -144,3 +144,4 @@ README.md
 Memecoin trading is extremely high risk. This bot executes real on-chain transactions.
 Test with a small funded wallet first. The filters reduce but do not eliminate rug risk.
 You are responsible for all trades and outcomes.
+# files
